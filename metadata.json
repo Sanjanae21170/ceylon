@@ -1,0 +1,6 @@
+{
+  "name": "Ceylon Explorer",
+  "description": "An immersive travel guide and booking platform for Sri Lanka, featuring curated destinations, real reviews, and secure tour bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
